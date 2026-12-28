@@ -12,7 +12,7 @@ Sou graduando em ADMINISTRACAO com uma trajetória que une a gestão de processo
 
 Desenvolvi uma aplicação personalizada de MONITORAMENTO DE FLUXOS FINANCEIROS (Payment Watcher), focada em automação de alertas e rigor no controle de prazos.
 
-Mantenho PORTIFOLIO atualizado com PROJETOS de AUTOMACAO FINANCEIRA, ANALISE DE DADOS, VIBE CODE e APLICACOES DE AUTOMACAO para PROCESSOS ADMININISTRATIVOS, GERENCIAIS e NEGOCIOS. Tenho domínio TECNOLOGICO e ferramentas de IA aplicadas à produtividade.
+Mantenho PORTIFOLIO atualizado com PROJETOS de AUTOMACAO FINANCEIRA, ANALISE DE DADOS, VIBE CODE e APLICACOES DE AUTOMACAO para PROCESSOS ADMININISTRATIVOS, GERENCIAIS e de NEGOCIOS. Tenho domínio TECNOLOGICO e ferramentas de IA aplicadas à produtividade.
 
 Com mais de 10 anos de EXPERIENCIA como TESOUREIRO VOLUNTARIO, desenvolvi um forte senso de RESPONSABILIDADE, RIGOR NA PRESTACAO DE CONTAS e organização. Sou movido pelo aprendizado contínuo e pela busca de soluções que tragam AGILIDADE E SEGURANCA OPERACIONAL.
 
