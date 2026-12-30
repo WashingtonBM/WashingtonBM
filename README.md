@@ -1,9 +1,9 @@
 👋 Olá, sou @WashingtonBM🎉, seja muito bem-vindo ao meu perfil!
-- 👀 Estou interessado em atuar em uma carreira de tecnologia.
-- 🌱 Estou cursando análise de Dados e diversas ferramentas tecnológicas.
-- 💞️ Estou procurando colaborar em administração e análise de dados.
+- 👀 Estou interessado em atuar em uma carreira focada na tecnologia.
+- 🌱 Estou cursando administração e tecnologias.
+- 💞️ Estou procurando colaborar taticamente em negócios.
 - 📫 Como entrar em contato comigo: atavés do Git e do  https://www.linkedin.com/in/washington-brito-tecnico-em-administracao/
-- 😄 Pronomes: Auxiliar, Asistente, Técnico;
+- 😄 Pronomes: Administrador, Técnico, Graduando.
 - ⚡ Curiosidade: Mais de 4 anos de estudo e prática em tecnologia.
   
 ✨Sobre✨
