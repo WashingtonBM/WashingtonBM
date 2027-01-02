@@ -1,5 +1,5 @@
 👋 Olá, sou @WashingtonBM🎉, seja muito bem-vindo ao meu perfil!
-- 👀 Estou interessado em atuar em uma carreira focada na tecnologia.
+- 👀 Estou interessado em atuar na carreira focada em negócios.
 - 🌱 Estou cursando administração e tecnologias.
 - 💞️ Estou procurando colaborar taticamente em negócios.
 - 📫 Como entrar em contato comigo: atavés do Git e do  https://www.linkedin.com/in/washington-brito-tecnico-em-administracao/
